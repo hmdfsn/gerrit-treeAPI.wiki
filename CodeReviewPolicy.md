@@ -1,4 +1,4 @@
-```json
+```
 
 -----BEGIN PGP MESSAGE-----
 Version: Keybase OpenPGP v2.1.0
